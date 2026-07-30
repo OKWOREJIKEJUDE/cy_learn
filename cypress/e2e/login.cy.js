@@ -9,6 +9,8 @@ describe('Login and Logout Test', () => {
     cy.get('input[name="btnLogin"]').click();
     cy.wait(1000)
     cy.wait(1000)
+
+    
     cy.scrollTo('bottom')
   })
 
