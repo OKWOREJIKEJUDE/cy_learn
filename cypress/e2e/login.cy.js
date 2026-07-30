@@ -4,10 +4,11 @@ describe('Login and Logout Test', () => {
     // Visit/Open the website
     cy.visit('https://demo.guru99.com/V4/')
     // Login
-    cy.get('input[name="uid"]').type('mngr652442')
-    cy.get('input[name="password"]').type('YjEhEma')
-    cy.get('input[name="btnLogin"]').click()
-    cy.wait(2000)
+    cy.get('input[name="uid"]').type('mngr652442');
+    cy.get('input[name="password"]').type('YjEhEma');
+    cy.get('input[name="btnLogin"]').click();
+    cy.wait(1000)
+    cy.wait(1000)
     cy.scrollTo('bottom')
   })
 
